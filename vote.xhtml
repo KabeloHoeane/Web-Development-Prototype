@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>iVoteSA - Cast Your Vote</title>
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+</head>
+<body>
+    <h2>Choose Your Political Party</h2>
+    <form action="confirmation.xhtml" method="get" onsubmit="return validateVote();">
+        <input type="radio" id="party1" name="party" value="ANC" />
+        <label for="party1">African National Congress (ANC)</label><br />
+
+        <input type="radio" id="party2" name="party" value="DA" />
+        <label for="party2">Democratic Alliance (DA)</label><br />
+
+        <input type="radio" id="party3" name="party" value="EFF" />
+        <label for="party3">Economic Freedom Fighters (EFF)</label><br />
+
+        <input type="radio" id="party4" name="party" value="MK" />
+        <label for="party4">uMkhonto weSizwe (MK)</label><br /><br />
+
+        <input type="submit" value="Submit Vote" />
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>

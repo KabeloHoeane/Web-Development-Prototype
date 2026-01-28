@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+
+<head>
+  <title>iVoteSA - Login</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <link rel="stylesheet" type="text/css" href="styles.css" />
+  <script type="text/javascript" src="script.js"></script>
+</head>
+
+<body>
+  <header>
+    <h1>iVoteSA</h1>
+    <p class="sub-title">Secure Online Voting System</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Voter Login</h2>
+      <p>Please enter your South African ID number and solve the simple CAPTCHA below to continue.</p>
+
+      <form id="loginForm" action="vote.xhtml" method="get" onsubmit="return validateLogin();">
+        <div>
+          <label for="idNumber">South African ID Number:</label><br />
+          <input type="text" id="idNumber" name="idNumber" maxlength="13" placeholder="Enter your 13-digit ID" /><br /><br />
+        </div>
+
+        <div>
+          <label for="captcha">What is 4 + 4?</label><br />
+          <input type="text" id="captcha" name="captcha" placeholder="Answer" /><br /><br />
+        </div>
+
+        <div>
+          <input type="submit" value="Login to Vote" />
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 iVoteSA | Ensuring every vote counts securely.</p>
+  </footer>
+</body>
+
+</html>
